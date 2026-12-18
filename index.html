@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>DueDeck Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; border-top: 5px solid #a52638; color: #25282e; font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 46rem; padding: 3rem 1.25rem; margin: auto; }
+    header { border-bottom: 1px solid #e4e6eb; padding-bottom: 1.25rem; }
+    .brand { display: flex; align-items: center; gap: .45rem; color: #a52638; font-weight: 700; }
+    h1, h2 { line-height: 1.2; letter-spacing: -.02em; }
+    h1 { margin: .65rem 0 .35rem; font-size: 2.25rem; }
+    h2 { margin: 1.8rem 0 .5rem; font-size: 1.35rem; }
+    p { margin: .6rem 0; }
+    small { color: #565d68; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: .55rem; }
+    li::marker, a { color: #922236; }
+    code { overflow-wrap: anywhere; }
+    @media print { main { padding: 0; } h2 { break-after: avoid; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="4" width="15" height="17" rx="3"/>
+          <path d="M9 2v4M16 2v4M9 11l1.5 1.5L13 10M9 17h7"/>
+        </svg>
+        DueDeck
+      </div>
+      <h1>Privacy policy</h1>
+      <small>Chrome extension 0.6.0 · Last updated December 16, 2026</small>
+    </header>
+
+    <p><strong>DueDeck keeps your coursework in your Chrome profile on this device.</strong>
+      It helps you organize assignments and track deadlines by semester. You can use it manually without connecting an account or importing anything.</p>
+
+    <h2>What you enter</h2>
+    <p>DueDeck saves semester names, archive status and the active semester, along with assignment titles, courses, dates, times, links, notes and completion status. It uses local identifiers and creation and update times to manage your records. Searches and filters operate in the popup and are not saved.</p>
+
+    <h2>What happens when you import</h2>
+    <p>Opening DueDeck gives it temporary access to the active tab. Only when you click an import button does it check the tab’s URL and run a reader on the supported page. The reader runs in an isolated environment in the main frame. DueDeck does not monitor your browsing history, sign in for you, read passwords or cookies, submit work or change the page.</p>
+    <ul>
+      <li><strong>NC State Moodle, WebAssign and Gradescope.</strong> DueDeck reads the rendered timeline or assignment list. It saves recognized assignments with course labels, deadlines, available time zone information, relevant course, assignment or event identifiers and supported links. It saves the time, counts and reasons for skipped items from the last successful Moodle import. WebAssign troubleshooting details about dates and page layout appear temporarily in the popup.</li>
+      <li><strong>Gmail.</strong> You save one allowed sender address and a default course. In a conversation you open, DueDeck compares expanded messages’ sender addresses and checks message identifiers. A displayed address can be spoofed. Verify the source before importing. DueDeck reads visible body text only when exactly one expanded message matches. It looks for deadlines locally and shows a preview. It does not read the subject text, search your inbox or download attachments.</li>
+    </ul>
+    <p>For Gmail, only assignments you confirm with <strong>Import Selected</strong> are saved. They can include text from the message, such as a title or course, plus a message identifier for duplicate detection and a conversation link. The reader sends candidate statements and identifiers to the popup locally. The full message body stays in the reader during processing and is not saved as a separate field. Closing the preview discards the unsaved candidates.</p>
+    <p>To recognize repeat imports and preserve your edits, DueDeck keeps source identifiers, the last imported values and which fields you changed. Editing an imported field can leave the original value in this local record.</p>
+
+    <h2>Where your data goes</h2>
+    <p>DueDeck uses Chrome’s local extension storage (<code>chrome.storage.local</code>). It does not sync your records across devices or send them to the developer, analytics providers, advertisers or other third parties. There is no developer access to your records through the extension, no tracking and no sale of data.</p>
+    <p>When you click a link such as <strong>Open Moodle</strong> or a linked assignment title, Chrome visits that address. The destination receives the normal web request and handles it under its own privacy policy. A link you enter may include private information. DueDeck requires HTTPS for new links and blocks embedded credentials and common token parameters. Keep passwords, access tokens and private data out of links and notes. An unusual link may still contain a secret.</p>
+    <p>DueDeck uses information only to provide the coursework features described here. Its use of information, including information received through Google APIs, complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noreferrer">Chrome Web Store User Data Policy, including the Limited Use requirements</a>.</p>
+
+    <h2>Keeping and removing your information</h2>
+    <p>Records stay in this installation until you edit or remove them or clear the extension’s storage. DueDeck does not add its own encryption. Anyone with access to your Chrome profile may be able to see your information.</p>
+    <ul>
+      <li><strong>Delete</strong> removes an assignment from its semester. A future import can add it again. Archiving a semester keeps its contents. Unarchive it to edit or delete assignments.</li>
+      <li><strong>Clear Gmail Settings</strong> removes the saved sender preference and default course. Previously imported assignments keep their message identifiers, course labels and conversation links until you delete those records.</li>
+      <li>When updating older records, DueDeck may keep a local migration backup. It removes recognized credential links and redundant Gmail fields from current records and supported backups. An assignment deletion also removes its backup row when the match is clear. Older copies can still contain deleted or edited information, including links and notes.</li>
+      <li>Backups have no automatic expiry. When a backup exists, verify the contents of all current and archived semesters before using <strong>Manage semesters → Delete backup…</strong>. Confirming permanently removes the recovery copy and keeps your current records.</li>
+      <li>To remove all DueDeck data for this installation, including archived records, import information, settings and any backup, uninstall DueDeck from <code>chrome://extensions</code>. This does not change your courses or email on the original websites.</li>
+    </ul>
+
+    <h2>Privacy questions</h2>
+    <p>Use the developer contact on DueDeck’s Chrome Web Store listing. Please leave private course details, email contents and credentials out of support requests.</p>
+  </main>
+</body>
+</html>
